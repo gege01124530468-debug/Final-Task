@@ -1,46 +1,59 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>صفحتي البحثية</title>
-<style>
-body{font-family:Tahoma;background:#FFF8E8;color:#333;line-height:1.8;margin:0}
-header{background:#5B3A8E;color:#fff;text-align:center;padding:30px 15px}
-main{max-width:800px;margin:20px auto;padding:0 15px}
-.card{background:#fff;border-radius:15px;padding:25px;margin-bottom:20px;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
-h2{color:#5B3A8E}
-button{background:#D4AF37;color:#fff;border:none;padding:12px 22px;border-radius:10px;font-size:16px;font-weight:bold;cursor:pointer;margin:10px 0}
-#welcomeMsg{color:#5B3A8E;font-weight:bold;font-size:19px}
-footer{text-align:center;padding:20px;color:#777}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Research - Final Task</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>صفحتي البحثية</h1><p>التكليف النهائي - CSS و JavaScript</p></header>
-<main>
-<div class="card">
-<h2>أهلاً بيك في صفحتي 👋</h2>
-<p>دي صفحة بحثية حسّنت شكلها بـ CSS وضفت ليها تفاعل بـ JavaScript.</p>
-<button onclick="sayHello()">اضغط هنا للترحيب</button>
-<p id="welcomeMsg"></p>
-</div>
-<div class="card">
-<h2>موضوع البحث</h2>
-<p>اكتبي هنا موضوع بحثك في 3 سطور.</p>
-<button onclick="toggleDetails()">إظهار / إخفاء التفاصيل</button>
-<div id="detailsBox"><p>أهم النقاط اللي وصلت ليها في البحث.</p><ul><li>النقطة الأولى</li><li>النقطة الثانية</li><li>النقطة الثالثة</li></ul></div>
-</div>
-<div class="card">
-<h2>غيّر شكل الصفحة</h2>
-<button onclick="changeColor()">غيّر لون الخلفية 🎨</button>
-</div>
-</main>
-<footer><p>Final Task - د / مهازغلول</p></footer>
-<script>
-function sayHello(){document.getElementById("welcomeMsg").textContent="أهلاً بيك نورت صفحتي 💗";}
-function toggleDetails(){let b=document.getElementById("detailsBox");b.style.display=(b.style.display==="none")?"block":"none";}
-let colors=["#FFF8E8","#E8F5E9","#E3F2FD","#FCE4EC"];let i=0;
-function changeColor(){i=(i+1)%colors.length;document.body.style.backgroundColor=colors[i];}
-</script>
+
+  <header>
+    <h1>My Research</h1>
+    <p class="subtitle">Artificial Intelligence and Its Impact on Our Life</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What is Research?</h2>
+      <p>Research is the process of searching for new knowledge and understanding a topic in a deeper way. It helps us to find answers, solve problems, and make better decisions in our daily life.</p>
+    </section>
+
+    <section>
+      <h2>What is Artificial Intelligence?</h2>
+      <p>Artificial Intelligence (AI) is a technology that allows computers and machines to think and learn like humans. It is used in many fields like education, medicine, business, and daily applications such as Google, YouTube, and ChatGPT.</p>
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800" alt="Artificial Intelligence">
+    </section>
+
+    <section>
+      <h2>Impact of AI on Our Life</h2>
+      <p>AI makes our life easier and faster. It helps students to learn, doctors to discover diseases, and companies to work more efficiently. But we must also use it in a responsible and safe way.</p>
+      <ul>
+        <li>Helps in education and learning</li>
+        <li>Helps doctors in medicine</li>
+        <li>Makes work faster and easier</li>
+        <li>Connects people around the world</li>
+      </ul>
+    </section>
+
+    <section class="buttons">
+      <button onclick="sayHello()">Click for Welcome Message 👋</button>
+      <button onclick="changeBackground()">Change Background Color 🎨</button>
+      <button onclick="toggleSection()">Show / Hide Section 👁️</button>
+      <p id="welcomeMessage"></p>
+    </section>
+
+    <section id="hiddenSection">
+      <h2>Conclusion</h2>
+      <p>In conclusion, Artificial Intelligence is one of the most important technologies of our time. If we use it correctly, it will help us build a better future.</p>
+      <p><b>By: Gege</b></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Final Task - Made by Gege 💗</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
